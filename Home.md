@@ -1,1 +1,3 @@
-Welcome to the Ki-Kinbo wiki!
+Team Information:
+Project Name: KII KINBO!!
+Team Name:  
