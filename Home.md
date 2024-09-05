@@ -3,4 +3,4 @@ Project Name: KII KINBO!!
 Team Name:  
 
 
-![vegetable](Resource/images/pic.png)
+![vegetable](Resource/images/pic.jpg)
