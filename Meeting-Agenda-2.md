@@ -4,7 +4,7 @@
 `Discord`
 ## Meeting Chair and Note Taker
 `Lamia Binta Latif` 
-`Yumna Tasnim`
+`Yumna Tasneem`
 ## Decision Needed
 * Updates about individual user story progression
 * Finalizing functional requirements
