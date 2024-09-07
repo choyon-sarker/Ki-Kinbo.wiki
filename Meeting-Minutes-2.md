@@ -1,7 +1,7 @@
 ## Date, Time and Location
 `September 7, 2024`
 `11:15 am`
-`Discord`
+`Discord `
 ## Attendees
 * Lamia Binta Latif (LB)
 * Raian Rashid (RR)
