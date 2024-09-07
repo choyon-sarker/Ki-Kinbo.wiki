@@ -1,5 +1,5 @@
 ## Date Time and Platform
-`September 5, 2024``11:20 am``Discord`
+`September 5, 2024` `11:20 am` `Discord`
 ## Attendees
 * Lamia Binta Latif (LB)
 * Raian Rashid (RR)
