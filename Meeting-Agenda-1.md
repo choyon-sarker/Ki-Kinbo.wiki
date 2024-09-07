@@ -1,4 +1,4 @@
-## Date And Time Perform 
+## Date Time and Perform 
 `5-09-2024` `11:20 am` `discord`
 
 ## Meeting Chair and Note Taker
