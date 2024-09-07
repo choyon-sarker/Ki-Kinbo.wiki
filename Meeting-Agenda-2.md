@@ -2,6 +2,9 @@
 `7 September 2024`
 `11:30 am`
 `Discord`
+## Meeting Chair and Note Taker
+`Lamia Binta Latif` 
+`Yumna Tasnim`
 ## Decision Needed
 * Updates about individual user story progression
 * Finalizing functional requirements
