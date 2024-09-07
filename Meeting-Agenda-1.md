@@ -6,8 +6,8 @@
 ## Information Updates/Reminders
 update of User story. Exploring discord, Trello, git hub, Overleaf. 
 ## Decision Needed
-* 1.Programming Language for our project
-* 2.Decision about the Framework that we will use in our “ Kiii Kinbo ” Project
+* Programming Language for our project
+* Decision about the Framework that we will use in our “ Kiii Kinbo ” Project
 ## General Items
 * Need a Trello board named documentation and coding standard for this project and team Member
 * Need to create 2 channel in discord name.
