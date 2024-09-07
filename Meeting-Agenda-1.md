@@ -1,14 +1,14 @@
 ## Date And Time Perform 
 5-09-2024 11:20 am discord
 
-# Meeting Chair and Note Taker
+##Meeting Chair and Note Taker
 Lamia Binta Latif, Raian Rashid Rimon 
-# Information Updates/Reminders
+## Information Updates/Reminders
 update of User story. Exploring discord, Trello, git hub, Overleaf. 
-# Decision Needed
+## Decision Needed
 * 1.Programming Language for our project
 * 2.Decision about the Framework that we will use in our “ Kiii Kinbo ” Project
-# General Items
+## General Items
 * Need a Trello board named documentation and coding standard for this project and team Member
 * Need to create 2 channel in discord name.
 * Need github account for all the team members.
