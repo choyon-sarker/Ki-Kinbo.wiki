@@ -15,8 +15,8 @@ Action | Member(s) | Deadline
 -- | -- | --
 Documentation Tool | LB | 12/09/2024
 Documentation Tool | CS | 12/09/2024
-Documentation Tool | NN | 12/09/2024
-Coding Standard | YT | 12/09/2024
+Documentation Tool | YT | 12/09/2024
+Coding Standard | NN | 12/09/2024
 Coding Standard | RR | 12/09/2024
 
 </div></b>
