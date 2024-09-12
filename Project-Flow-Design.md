@@ -4,116 +4,42 @@ Team Name:
 
 ![vegetable](Resource/images/pic.jpg)
 
-# 6. Supershop Website Assets
+# Supershop Website Assets
 
-## Images
+## 1. Images
 
-### Hero Images
+- **Hero & Promotional**: Key product/category images and banners.
+- **Product**: High-quality product photos and lifestyle shots.
+- **Category**: Icons and visuals for categories.
+- **Branding**: Logos and brand imagery.
+- **UI Elements**: Navigation icons, buttons, badges.
+- **Backgrounds**: Textures/patterns.
 
-- High-resolution images showcasing key products or categories
-- Images for promotional banners or seasonal campaigns
+## 2. Sounds
 
-### Product Images
+- **Background Music**: Optional light music.
+- **Sound Effects**: Clicks and notifications.
 
-- High-quality images of individual products from different angles
-- Close-ups for detailed views
-- Lifestyle images showing products in use
+## 3. Graphics
 
-### Category Images
+- **Infographics**: Process/features visuals.
+- **Illustrations**: Custom art and icons.
 
-- Visuals representing different product categories or departments
-- Icons or illustrations for each category
+## 4. Videos
 
-### Branding Images
+- **Product Demos**: Showcases of products.
+- **Brand Story**: (Optional) Brand history video.
+- **Tutorials**: How-to videos.
 
-- Logo in various formats (e.g., PNG, SVG)
-- Brand-specific imagery or icons
+## 5. Text Content
 
-### Promotional Images
+- **Headlines/Taglines**: For banners and promotions.
+- **Product Descriptions**: Detailed info.
+- **CTAs**: Buttons and links.
+- **Legal Info**: Privacy policy, terms.
 
-- Banners for sales, discounts, or special offers
-- Image assets for featured deals or limited-time promotions
+## 6. Other
 
-### User Interface (UI) Elements
-
-- Icons for navigation (e.g., cart, search, user profile)
-- Buttons and badges (e.g., “Add to Cart,” “New Arrival”)
-
-### Testimonials & Reviews
-
-- Customer images (if applicable) or stylized review graphics
-
-### Backgrounds
-
-- Subtle textures or patterns for sections or pages
-
-## Sounds
-
-### Background Music
-
-- Optional: Light, non-distracting background music for a welcoming atmosphere
-
-### Sound Effects
-
-- Click sounds for buttons and interactive elements
-- Notification sounds for cart updates, messages, etc.
-
-## Graphics & Illustrations
-
-### Infographics
-
-- Visuals for explaining processes or features (e.g., “How to Shop,” “Delivery Info”)
-
-### Illustrations
-
-- Custom illustrations to complement content or add visual interest
-
-### Icons
-
-- Custom icons for various functions (e.g., filters, sorting options)
-
-## Videos
-
-### Product Demos
-
-- Short videos showcasing products in action or highlighting features
-
-### Brand Story
-
-- A video about the brand’s history, mission, or values (optional)
-
-### Tutorials
-
-- How-to videos for using the website or products
-
-## Text Content
-
-### Headlines and Taglines
-
-- Text for hero sections, banners, and promotional content
-
-### Product Descriptions
-
-- Detailed and engaging descriptions for each product
-
-### Calls-to-Action (CTAs)
-
-- Text for buttons and links (e.g., “Shop Now,” “Learn More”)
-
-### Legal Information
-
-- Privacy policy, terms and conditions, and return policy text
-
-## Other Assets
-
-### Fonts
-
-- Web-safe or custom fonts for headings, body text, and UI elements
-
-### Color Palette
-
-- Hex codes or color swatches for brand colors and website design
-
-### Style Guide
-
-- Document outlining the visual and tonal style for consistency
+- **Fonts**: Web-safe/custom.
+- **Color Palette**: Brand colors.
+- **Style Guide**: Visual and tonal guidelines.
