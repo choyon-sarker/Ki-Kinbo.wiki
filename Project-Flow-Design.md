@@ -50,4 +50,4 @@ Team Name:
 
 ## 7. Project Flow 
 - **Headlines/Taglines**: Track Order (Lamia Binta Latif).
-![Track Order Diagram](Resource\images\Track order.png)
+![](Resource/images/Track order.png)
