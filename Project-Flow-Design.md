@@ -28,17 +28,14 @@
 
 # UI Design and Interface
 - **Track Order (Lamia Binta Latif)**: 
-
 <img width="214" alt="Track_order" src="https://github.com/user-attachments/assets/bf3c270e-3f0c-40a2-8390-6a44f4e25a0a">
 
 - **Add to Cart (Choyon Sarker)**: 
-
 <img width="214" alt="Add_to_cart1" src="https://github.com/user-attachments/assets/cf726464-cd71-4b59-a20d-976d2414f202">
 
 <img width="214" alt="Add_to_cart2" src="https://github.com/user-attachments/assets/bbe0fac7-cec4-4c00-b1e3-5fd8796bc1d7">
 
 - **Payment Options (Raian Rashid)**:
-
 <img width="214" alt="Payment_Options" src="https://github.com/user-attachments/assets/6310ddc4-2c7b-4a93-bc1f-0eaf64875330">
 
 - **Search Bar (Nuzhat Nairy Afrin)**:
