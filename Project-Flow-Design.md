@@ -3,7 +3,7 @@
 ![vegetable](Resource/images/pic.jpg)
 
 # Team And Title Details
-- **Team Name**: PentaByte
+- **Team Name**: LessThanSix
 - **Project Title**: Ki-Kinbo!!
 
 # UI Design and Interface
