@@ -41,6 +41,9 @@
 - **Search Bar (Nuzhat Nairy Afrin)**:
 <img width="214" alt="Search" src="https://github.com/user-attachments/assets/816011f9-1390-478a-80ec-ea2760b3e9e5">
 
+- **User Profile (Yumna Tasneem)**:
+<img width="214" alt="User_Profile" src="https://github.com/user-attachments/assets/f5560c95-140b-4b10-a9b0-28b2afe2992c">
+
 # Supershop Usage
 
 ## User Login
