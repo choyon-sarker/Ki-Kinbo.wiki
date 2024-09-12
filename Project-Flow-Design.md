@@ -50,3 +50,8 @@
 - **Track Order (Lamia Binta Latif)**: 
 
 <img width="214" alt="Track_order" src="https://github.com/user-attachments/assets/bf3c270e-3f0c-40a2-8390-6a44f4e25a0a">
+
+- **Add to Cart (Choyon Sarker)**: 
+![add to](https://github.com/user-attachments/assets/0bf2e2e3-727b-444c-af9b-f26afb2a4deb)
+
+
