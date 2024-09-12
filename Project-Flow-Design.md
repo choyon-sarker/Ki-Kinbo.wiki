@@ -12,7 +12,7 @@
 <img width="214" alt="Track_order" src="https://github.com/user-attachments/assets/bf3c270e-3f0c-40a2-8390-6a44f4e25a0a">
 
 - **
-![final_project](https://github.com/user-attachments/assets/662a1532-b0e0-4fd1-86d6-53917be7585f)
+
 Add to Cart (Choyon Sarker)**: 
 
 <img width="214" alt="Add_to_cart1" src="https://github.com/user-attachments/assets/cf726464-cd71-4b59-a20d-976d2414f202">
@@ -20,7 +20,7 @@ Add to Cart (Choyon Sarker)**:
 <img width="214" alt="Add_to_cart2" src="https://github.com/user-attachments/assets/bbe0fac7-cec4-4c00-b1e3-5fd8796bc1d7">
  
 # Project flow screens and flow
-<img width="214" alt="Project flow screens" src="https://github.com/user-attachments/assets/662a1532-b0e0-4fd1-86d6-53917be7585f">
+![final_project](https://github.com/user-attachments/assets/662a1532-b0e0-4fd1-86d6-53917be7585f)
 
 # Supershop Website Assets
 
