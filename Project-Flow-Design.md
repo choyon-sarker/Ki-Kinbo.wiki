@@ -4,6 +4,10 @@ Team Name:
 
 ![vegetable](Resource/images/pic.jpg)
 
+# Team And Title Details
+- **Team Name**: PentaByte
+- **Project Title**: Ki-Kinbo!!
+
 # Supershop Website Assets
 
 ## 1. Images
