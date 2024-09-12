@@ -50,4 +50,4 @@ Team Name:
 
 ## 7. Project Flow 
 - **Headlines/Taglines**: Track Order (Lamia Binta Latif).
-![a]("C:\Users\LENOVO\OneDrive\Desktop\4-1\CSE-404 SWE LAb\lab 3.1\Ki-Kinbo.wiki\Resource\images\Track order.png")
+![Track Order Diagram](Resource\images\Track order.png)
