@@ -6,6 +6,23 @@
 - **Team Name**: LessThanSix
 - **Project Title**: Ki-Kinbo!!
 
+# OVERVIEW OF SUPERSHOP MANAGEMNET SYSTEM:
+**Description:**:
+  - The online supershop management system is designed to streamline the operations of an online retail store. It allows store managers to efficiently manage inventory, process orders, and handle customer interactions, all through a user-friendly web interface.
+
+**Story:**
+  - In this system, store managers oversee day-to-day operations, including product listings, order fulfillment, and customer service. The interface supports tasks such as updating inventory, processing payments, and tracking orders, ensuring smooth and efficient store management.
+
+- **Target Platform:**
+  - The system is developed as an android application, accessible via modern smart phones.
+
+- **Visual Style:**
+  - The visual style features a clean, modern design with intuitive navigation. It employs a color scheme that reflects the brand's identity, with clear typography and high-quality images to enhance user experience.
+
+- **Audio Style:**
+  - The application includes subtle sound effects for interactions such as button clicks and notifications. These sounds are designed to be unobtrusive and enhance the user experience without being distracting.
+
+
 # Project flow screens and flow
 <img width="400" alt="Project Flow" src="https://github.com/user-attachments/assets/662a1532-b0e0-4fd1-86d6-53917be7585f">
 
