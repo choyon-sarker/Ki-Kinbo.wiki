@@ -16,6 +16,10 @@
 <img width="214" alt="Add_to_cart1" src="https://github.com/user-attachments/assets/cf726464-cd71-4b59-a20d-976d2414f202">
 
 <img width="214" alt="Add_to_cart2" src="https://github.com/user-attachments/assets/bbe0fac7-cec4-4c00-b1e3-5fd8796bc1d7">
+
+- **Payment Options (Raian Rashid)**:
+
+
  
 # Project flow screens and flow
 ![final_project](https://github.com/user-attachments/assets/662a1532-b0e0-4fd1-86d6-53917be7585f)
