@@ -47,3 +47,6 @@ Team Name:
 - **Fonts**: Web-safe/custom.
 - **Color Palette**: Brand colors.
 - **Style Guide**: Visual and tonal guidelines.
+
+## 7. Project Flow 
+- **Headlines/Taglines**: Track Order (Lamia Binta Latif).
