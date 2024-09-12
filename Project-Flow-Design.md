@@ -19,8 +19,8 @@
 
 - **Payment Options (Raian Rashid)**:
 
+![Pay_Bill](https://github.com/user-attachments/assets/6310ddc4-2c7b-4a93-bc1f-0eaf64875330)
 
- 
 # Project flow screens and flow
 ![final_project](https://github.com/user-attachments/assets/662a1532-b0e0-4fd1-86d6-53917be7585f)
 
