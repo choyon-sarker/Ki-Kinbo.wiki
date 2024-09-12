@@ -48,4 +48,4 @@
 
 ## 7. Project Flow 
 - **Track Order (Lamia Binta Latif)**: 
-![](Resource/images/Track order.png)
+![Track order Diagram](Resource/images/Track order.png)
