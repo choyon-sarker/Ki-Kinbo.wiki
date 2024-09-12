@@ -22,9 +22,41 @@ Add to Cart (Choyon Sarker)**:
 # Project flow screens and flow
 ![final_project](https://github.com/user-attachments/assets/662a1532-b0e0-4fd1-86d6-53917be7585f)
 
-# Supershop Website Assets
+# Supershop Usage
 
-## 1. Images
+## User Login
+
+- Users provide credentials, which the system verifies. Successful logins grant access to the dashboard or shopping page. Failed attempts show error messages.
+- **Events:** Successful logins create user sessions; multiple failed attempts may lock accounts.
+- **Requirements:** Secure authentication and error handling.
+
+## Product Browsing
+
+- Users add items to the cart, review totals, and proceed to checkout after providing payment and shipping details
+- **Events:** Clicking opens a product detail page; items can be added to the cart.
+- **Requirements:** High-quality images and product descriptions.
+
+## Shopping Cart and Checkout
+
+- Users add items to the cart, review totals, and proceed to checkout after providing payment and shipping details.
+- **Events:** Real-time cart updates; checkout generates order confirmations.
+- **Requirements:** Secure payment system and product availability validation.
+
+## Legal Checkout
+
+- Valid checkout requires completed payment and shipping info, with agreement to terms.
+- **Events:** Successful payment triggers an order confirmation and inventory updates.
+- **Requirements:** Input validation, secure data transmission.
+
+## Order Tracking and History
+
+- Users can track order status, with updates on processing, shipping, and delivery.
+- **Events:** Status changes trigger notifications.
+- **Requirements:** Integrated order tracking and notification system.
+
+# Supershop Assets
+
+## Images
 
 - **Hero & Promotional**: Key product/category images and banners.
 - **Product**: High-quality product photos and lifestyle shots.
@@ -33,30 +65,30 @@ Add to Cart (Choyon Sarker)**:
 - **UI Elements**: Navigation icons, buttons, badges.
 - **Backgrounds**: Textures/patterns.
 
-## 2. Sounds
+## Sounds
 
 - **Background Music**: Optional light music.
 - **Sound Effects**: Clicks and notifications.
 
-## 3. Graphics
+## Graphics
 
 - **Infographics**: Process/features visuals.
 - **Illustrations**: Custom art and icons.
 
-## 4. Videos
+## Videos
 
 - **Product Demos**: Showcases of products.
 - **Brand Story**: (Optional) Brand history video.
 - **Tutorials**: How-to videos.
 
-## 5. Text Content
+## Text Content
 
 - **Headlines/Taglines**: For banners and promotions.
 - **Product Descriptions**: Detailed info.
 - **CTAs**: Buttons and links.
 - **Legal Info**: Privacy policy, terms.
 
-## 6. Other
+## Other
 
 - **Fonts**: Web-safe/custom.
 - **Color Palette**: Brand colors.
