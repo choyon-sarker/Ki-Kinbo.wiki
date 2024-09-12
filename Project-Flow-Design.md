@@ -1,6 +1,4 @@
-Team Information:
-Project Name: KII KINBO!!
-Team Name:
+
 
 ![vegetable](Resource/images/pic.jpg)
 
@@ -49,5 +47,4 @@ Team Name:
 - **Style Guide**: Visual and tonal guidelines.
 
 ## 7. Project Flow 
-- **Headlines/Taglines**: Track Order (Lamia Binta Latif).
-![](Resource/images/Track order.png)
+- **Track Order (Lamia Binta Latif)**: ![](Resource/images/Track order.png)
