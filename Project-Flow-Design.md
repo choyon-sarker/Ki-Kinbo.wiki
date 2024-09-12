@@ -22,7 +22,7 @@
 <img width="214" alt="Payment_Options" src="https://github.com/user-attachments/assets/6310ddc4-2c7b-4a93-bc1f-0eaf64875330">
 
 - **Search Bar (Nuzhat Nairy Afrin)**:
-![figma](https://github.com/user-attachments/assets/816011f9-1390-478a-80ec-ea2760b3e9e5)
+<img width="214" alt="Search" src="![figma](https://github.com/user-attachments/assets/816011f9-1390-478a-80ec-ea2760b3e9e5)">
 
 # Project flow screens and flow
 ![final_project](https://github.com/user-attachments/assets/662a1532-b0e0-4fd1-86d6-53917be7585f)
