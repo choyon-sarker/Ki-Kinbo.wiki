@@ -6,6 +6,9 @@
 - **Team Name**: LessThanSix
 - **Project Title**: Ki-Kinbo!!
 
+# Project flow screens and flow
+<img width="214" alt="Project Flow" src="https://github.com/user-attachments/assets/662a1532-b0e0-4fd1-86d6-53917be7585f">
+
 # UI Design and Interface
 - **Track Order (Lamia Binta Latif)**: 
 
@@ -23,9 +26,6 @@
 
 - **Search Bar (Nuzhat Nairy Afrin)**:
 <img width="214" alt="Search" src="https://github.com/user-attachments/assets/816011f9-1390-478a-80ec-ea2760b3e9e5">
-
-# Project flow screens and flow
-![final_project](https://github.com/user-attachments/assets/662a1532-b0e0-4fd1-86d6-53917be7585f)
 
 # Supershop Usage
 
