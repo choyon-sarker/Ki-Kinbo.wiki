@@ -47,4 +47,5 @@
 - **Style Guide**: Visual and tonal guidelines.
 
 ## 7. Project Flow 
-- **Track Order (Lamia Binta Latif)**: ![](Resource/images/Track order.png)
+- **Track Order (Lamia Binta Latif)**: 
+![](Resource/images/Track order.png)
