@@ -7,7 +7,7 @@
 - **Project Title**: Ki-Kinbo!!
 
 # Project flow screens and flow
-<img width="250" alt="Project Flow" src="https://github.com/user-attachments/assets/662a1532-b0e0-4fd1-86d6-53917be7585f">
+<img width="300" alt="Project Flow" src="https://github.com/user-attachments/assets/662a1532-b0e0-4fd1-86d6-53917be7585f">
 
 # UI Design and Interface
 - **Track Order (Lamia Binta Latif)**: 
