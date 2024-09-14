@@ -78,7 +78,7 @@
 
 # Supershop Assets
 
-## Images
+**Images**
 
 - **Hero & Promotional**: Key product/category images and banners.
 - **Product**: High-quality product photos and lifestyle shots.
@@ -87,30 +87,30 @@
 - **UI Elements**: Navigation icons, buttons, badges.
 - **Backgrounds**: Textures/patterns.
 
-## Sounds
+**Sounds**
 
 - **Background Music**: Optional light music.
 - **Sound Effects**: Clicks and notifications.
 
-## Graphics
+**Graphics**
 
 - **Infographics**: Process/features visuals.
 - **Illustrations**: Custom art and icons.
 
-## Videos
+**Videos**
 
 - **Product Demos**: Showcases of products.
 - **Brand Story**: (Optional) Brand history video.
 - **Tutorials**: How-to videos.
 
-## Text Content
+**Text Content**
 
 - **Headlines/Taglines**: For banners and promotions.
 - **Product Descriptions**: Detailed info.
 - **CTAs**: Buttons and links.
 - **Legal Info**: Privacy policy, terms.
 
-## Other
+**Other**
 
 - **Fonts**: Web-safe/custom.
 - **Color Palette**: Brand colors.
