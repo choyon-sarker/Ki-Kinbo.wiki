@@ -46,31 +46,31 @@
 
 # Supershop Usage
 
-## User Login
+**User Login**
 
 - Users provide credentials, which the system verifies. Successful logins grant access to the dashboard or shopping page. Failed attempts show error messages.
 - **Events:** Successful logins create user sessions; multiple failed attempts may lock accounts.
 - **Requirements:** Secure authentication and error handling.
 
-## Product Browsing
+**Product Browsing**
 
 - Users add items to the cart, review totals, and proceed to checkout after providing payment and shipping details
 - **Events:** Clicking opens a product detail page; items can be added to the cart.
 - **Requirements:** High-quality images and product descriptions.
 
-## Shopping Cart and Checkout
+**Shopping Cart and Checkout**
 
 - Users add items to the cart, review totals, and proceed to checkout after providing payment and shipping details.
 - **Events:** Real-time cart updates; checkout generates order confirmations.
 - **Requirements:** Secure payment system and product availability validation.
 
-## Legal Checkout
+**Legal Checkout**
 
 - Valid checkout requires completed payment and shipping info, with agreement to terms.
 - **Events:** Successful payment triggers an order confirmation and inventory updates.
 - **Requirements:** Input validation, secure data transmission.
 
-## Order Tracking and History
+**Order Tracking and History**
 
 - Users can track order status, with updates on processing, shipping, and delivery.
 - **Events:** Status changes trigger notifications.
