@@ -6,7 +6,7 @@
 - **Team Name**: LessThanSix
 - **Project Title**: Ki-Kinbo!!
 
-# OVERVIEW OF SUPERSHOP MANAGEMENT SYSTEM:
+# Overview Of Supershop Management System
 **Description:**
   - The online supershop management system is designed to streamline the operations of an online retail store. It allows store managers to efficiently manage inventory, process orders, and handle customer interactions, all through a user-friendly web interface.
 
