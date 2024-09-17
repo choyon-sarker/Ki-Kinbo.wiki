@@ -372,7 +372,7 @@ supershop.
 
 #### 2.3.1 Hardware Platform
 
-Desktop/Laptop (Windows or Linus)
+**Desktop/Laptop (Windows or Linus)**
 
 Minimum Configuration:
 
@@ -390,7 +390,7 @@ Recommended Configuration:
 - Graphics: Full HD (1920x1080) or higher screen resolution. A dedicated GPU for faster emulation, such
     as an NVIDIA or AMD graphics card.
 
-Mac (macOs)
+**Mac (macOs)**
 
 Minimum Configuration:
 
@@ -406,7 +406,7 @@ Recommended Configuration:
 - Storage: 256 GB SSD or more.
 - Graphics: Full HD (1920x1080) or higher. More core GPU is recommended.
 
-Smartphone (Android)
+**Smartphone (Android)**
 
 Minimum Configuration:
 
@@ -422,7 +422,7 @@ Recommended Configuration:
 - Storage: 32 GB of internal storage
 - Screen Resolution: 720 x 1280 pixels (HD) minimum, but targeting Full HD (1080p) or higher is ideal.
 
-Smartphone (iOS)
+**Smartphone (iOS)**
 
 Minimum Configuration:
 
