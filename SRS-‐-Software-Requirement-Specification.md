@@ -48,10 +48,6 @@ stakeholders include:
 - Business Analysts (BAs):responsible for identifying and outlining business requirements.
 - Project Managers (PMs):supervising the development process.
 - System Architects:responsible for designing the overall system structure.
-
-
-Chapter 1: Introduction 3
-
 - UI/UX Designers:focus on the user interface and experience design.
 - Developers:involved in programming and system implementation.
 - QA/QC Engineers:maintaining product quality.
@@ -97,8 +93,6 @@ experiences by improving ease of use and navigation.
 Developers will use the platform to implement features, translate business requirements into functional code,
 and maintain system performance through updates and optimizations.
 
-
-Chapter 1: Introduction 4
 
 #### 1.3.7 QA/QC Engineers
 
@@ -148,7 +142,6 @@ can browse and purchase a wide range of products from the comfort of their homes
 shopping experience, offering convenience and accessibility while building a strong market presence
 
 
-Chapter 1: Introduction 5
 
 #### 1.4.2 Benefits and Objectives
 
@@ -201,7 +194,6 @@ about system functionalities and policies. This could result in a mismatch betwe
 system’s capabilities.
 
 
-Chapter 1: Introduction 6
 
 #### 1.5.4 Performance Issues
 
@@ -241,7 +233,6 @@ changes. Ongoing communication and updates are necessary to ensure that the syst
 stakeholder expectations.
 
 
-##### 7
 
 ## Chapter 2
 
@@ -282,7 +273,6 @@ Characteristics
     well-stocked.
 
 
-Chapter 2: Overall Description 8
 
 - They monitor sales performance and generate reports to analyze trends, helping to optimize product
     offerings and promotions.
@@ -335,7 +325,6 @@ Characteristics
     comply with company policies and regulations.
 
 
-Chapter 2: Overall Description 9
 
 ### 2.2 User Needs
 
@@ -378,7 +367,6 @@ supershop.
     important details, keeping them informed throughout their shopping journey.
 
 
-Chapter 2: Overall Description 10
 
 ### 2.3 Operating Environment
 
@@ -424,10 +412,6 @@ Minimum Configuration:
 
 - Processor (CPU): A quad-core processor.
 - RAM: At least 2 GB RAM
-
-
-Chapter 2: Overall Description 11
-
 - Storage: At least 8 GB of internal storage
 - Screen Resolution: 480 x 800 pixels minimum
 
@@ -474,7 +458,6 @@ Recommended Configuration:
 - Safari (latest stable version)
 
 
-Chapter 2: Overall Description 12
 
 #### 2.3.4 Database Compatibility
 
@@ -526,7 +509,6 @@ Chapter 2: Overall Description 12
     returns, and customer protection laws to ensure compliance.
 
 
-Chapter 2: Overall Description 13
 
 #### 2.4.5 Resource Constraints
 
@@ -579,7 +561,6 @@ It is assumed that customers and store managers will actively use the platform f
 purchasing, and managing inventory and transactions.
 
 
-Chapter 2: Overall Description 14
 
 #### 2.5.7 Administrator Expertise
 
@@ -597,7 +578,6 @@ It is assumed that the platform will be adaptable to future technological advanc
 continued relevance and functionality.
 
 
-##### 15
 
 ## Chapter 3
 
@@ -638,7 +618,6 @@ Success:
     appropriate permissions and features.
 
 
-Chapter 3: Requirements 16
 
 Failure:
 
@@ -690,7 +669,6 @@ As a shop manager, I want to implement a feature that allows me to recommend pro
 on their personal preferences and browsing and searching history.
 
 
-Chapter 3: Requirements 17
 
 Success:
 
@@ -734,7 +712,6 @@ Success:
 - Similar products with good ratings are suggested based on customer preferences or browsing history.
 
 
-Chapter 3: Requirements 18
 
 Failure:
 
@@ -784,7 +761,6 @@ Success:
 - Customers can view a summary of their cart, including item details, quantities, and total price.
 
 
-Chapter 3: Requirements 19
 
 Failure:
 
@@ -832,7 +808,6 @@ Display Messages
 - “Unable to process cash on delivery. Please try again or contact customer support for assistance.”
 
 
-Chapter 3: Requirements 20
 
 #### 3.1.11 Tracking Order
 
@@ -871,7 +846,6 @@ Failure:
 - The estimated delivery date may be calculated incorrectly due to system errors or data inaccuracies.
 
 
-Chapter 3: Requirements 21
 
 #### 3.1.12 Delivery
 
@@ -922,7 +896,6 @@ As a shop manager, I want to be able to efficiently manage and oversee all custo
 timely processing, track order statuses, and address any issues that arise.
 
 
-Chapter 3: Requirements 22
 
 Success:
 
@@ -967,12 +940,7 @@ Success:
 - The manager updates product stock levels, and the changes are immediately reflected on the application
     for customers to view.
 - The manager can easily verify that the stock information is accurate and up-to-date.
-- The manager configures automated "low stock" alerts to notify customers when inventory levels are
-    running low.
-
-
-Chapter 3: Requirements 23
-
+- The manager configures automated "low stock" alerts to notify customers when inventory levels are running low.
 - The alerts are triggered based on predefined stock thresholds set by the manager.
 - The manager also receives a notification when stock levels fall below or reach the threshold
 - The manager allows customers to subscribe to restock notifications.
@@ -1013,7 +981,6 @@ Success:
     intervals.
 
 
-Chapter 3: Requirements 24
 
 Failure:
 
@@ -1058,10 +1025,6 @@ Failure:
     permissions.
 - Promotional offers do not appear on the product listing page or during checkout, causing customers to
     miss out on the discounts.
-
-
-Chapter 3: Requirements 25
-
 - Promotions are not automatically applied to the final price during checkout, resulting in customers not
     receiving their intended discounts.
 - Display message, "Promotion details are temporarily unavailable. Please try again later."
@@ -1103,7 +1066,6 @@ Failure:
     their inquiry, resulting in potential loss of valuable feedback and assistance requests.
 
 
-Chapter 3: Requirements 26
 
 ### 3.2 Non Functional Requirements
 
