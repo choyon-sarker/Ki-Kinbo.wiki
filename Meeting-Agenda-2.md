@@ -1,7 +1,7 @@
 ## Date Time and Platform
 `15 September 2024` `12:10 pm` `Discord`
 ## Meeting Chair and Note Taker
-`Rain Rashid` `Yumna Tasneem`
+`Raian Rashid` `Yumna Tasneem`
 ## Information Updates/Reminders
 * SRS completion
 * Updates on Trello board
