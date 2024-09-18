@@ -1,6 +1,4 @@
-<<<<<<< HEAD
-## 
-=======
+
 ## Date Time and Platform
 `15 September 2024` `12:10 pm` `Discord`
 ## Meeting Chair and Note Taker
@@ -20,4 +18,4 @@
 * Assign member(s) for DB schema.
 * Explore software architecture and assign members accordingly.
 * Post content on google drive folders accordingly.
->>>>>>> c9c1e17 (meeting agenda 2 added)
+
