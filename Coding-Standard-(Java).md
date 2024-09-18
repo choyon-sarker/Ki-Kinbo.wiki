@@ -1,7 +1,9 @@
 # Coding Standard and Guidelines of Java
 
 # Author
-`Raian Rashid (RR)`
+`RAIAN RASHID (RR)`
+
+#### September 2024
 
 ## 1 Basic Rules to Follow
 
