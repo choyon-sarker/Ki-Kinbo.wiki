@@ -46,22 +46,8 @@ line and starts with the @ character.
 
 Here’s an example of a class documented using KDoc:
 
-/∗∗
-∗ A group o f ∗members∗.
-∗
-∗ T h i s c l a s s h a s no u s e f u l l o g i c ; i t ’ s j u s t a d o c u m e n t a t i o n example.
-∗
-∗ @param T t h e t y p e o f a member i n t h i s group.
-∗ @ p r o p e r t y name t h e name o f t h i s group.
-∗ @ c o n s t r u c t o r C r e a t e s an empty group.
-∗/
-c l a s s Group<T>( v a l name : S t r i n g ) {
-/∗∗
-∗ Adds a [ member ] t o t h i s group.
-∗ @ r e t u r n t h e new s i z e o f t h e group.
-∗/
-f u n add ( member : T ) : I n t {... }
-}
+<img src="https://github.com/user-attachments/assets/28d9487b-da95-40bd-a0b3-006ed4241966" alt="Image" width="600"/>
+
 
 ## 4 Block Tags in KDoc
 
