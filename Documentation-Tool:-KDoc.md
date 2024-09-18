@@ -46,7 +46,7 @@ line and starts with the @ character.
 
 Here’s an example of a class documented using KDoc:
 
-```
+```java
 /∗∗
  ∗ A group of ∗members∗.
  ∗
