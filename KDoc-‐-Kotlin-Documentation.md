@@ -1,12 +1,12 @@
 # Exploration Report: Kotlin Documentation Tool
 
 # (KDoc)
+#### Prepared by
 
-## Lamia Binta Latif
+`NUZHAT NAIRY AFRIN` `LAMIA BINTA LATIF`
 
-## Nuzhat Nairy Afrin
+#### September 2024
 
-## September 18, 2024
 
 ## 1 Introduction
 
@@ -21,7 +21,8 @@ KII-KINBOsupershop app.
 
 ## 2 How To Install KDoc
 
-Click here: Installation Guide
+Click here: [Installation Guide](https://www.youtube.com/watch?si=z6ohvrTxDpOyrSRG&v=GesMbOt5hIo&feature=youtu.be)
+
 
 ## 3 Overview of KDoc
 
@@ -80,6 +81,8 @@ the documentation is not only informative but also easy to read.
 Example:
 
 ```
+<img src="https://github.com/user-attachments/assets/b8d7d105-0c33-459b-a699-a9eb8d95b4b1" alt="Image" width="600"/>
+
 Figure 1: An example image
 ```
 ## 6 Dokka – Generating Documentation
@@ -99,9 +102,11 @@ automated documentation generation.
 
 
 ```
+
 Figure 2: Adding the Dokka plugin in Gradle
 ```
 ```
+
 Figure 3: Running the Gradle command
 ```
 ## 7 Best Practices for Using KDoc
