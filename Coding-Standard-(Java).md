@@ -373,4 +373,4 @@ Day currentDay = Day.MONDAY;
 ## References:
 -  [Medium](https://medium.com/@raghunathchavva/java-coding-standards-and-best-practices-write-high-quality-code-fafc4ad070c3)
 -  [Java Point](https://www.javatpoint.com/coding-guidelines-in-java)
--  [Geeksforgeeks](https://www.geeksforgeeks.org/comments-in-java/?ref=nextarticle)
+-  [GeeksforGeeks](https://www.geeksforgeeks.org/comments-in-java/?ref=nextarticle)
