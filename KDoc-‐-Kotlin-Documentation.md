@@ -46,9 +46,24 @@ line and starts with the @ character.
 
 Here’s an example of a class documented using KDoc:
 
-<img src="https://github.com/user-attachments/assets/28d9487b-da95-40bd-a0b3-006ed4241966" alt="Image" width="600"/>
-
-
+```
+/∗∗
+ ∗ A group of ∗members∗.
+ ∗
+ ∗ This class has no useful logic ; it ’s just a documentation example.
+ ∗
+ ∗ @param T the type of a member in this group.
+ ∗ @property name the name of this group.
+ ∗ @constructor Creates an empty group.
+ ∗/
+ class Group<T>(val name: String) {
+ /∗∗
+ ∗ Adds a [member] to this group.
+ ∗ @return the new size of the group.
+ ∗/
+ fun add(member: T): Int { ... }
+ }
+```
 ## 4. Block Tags in KDoc
 
 KDoc currently supports the following block tags:
