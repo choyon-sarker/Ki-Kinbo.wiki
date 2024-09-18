@@ -162,7 +162,7 @@ ForKII-KINBO, our online supershop app, KDoc offers several benefits:
 Kotlin’s KDoc is a powerful tool for documenting code, especially when com-
 bined with Dokka for generating polished documentation. It improves the qual-
 ity of the codebase and enhances team collaboration.
-ForKII-KINBO, KDoc will be invaluable in documenting classes, functions,
+For KII-KINBO, KDoc will be invaluable in documenting classes, functions,
 and properties to ensure that the app is easy to understand and maintain. With
 Dokka, we can generate well-organized HTML documentation, useful for future
 developers and stakeholders.
