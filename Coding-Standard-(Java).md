@@ -257,7 +257,7 @@ Example:
 // right way
 add (a, b, c, d) ;
 // wrong way
-add (a,b,c,d) ;
+add(a,b,c,d) ;
 ```
 - Colons should be surrounded by white space.
 
