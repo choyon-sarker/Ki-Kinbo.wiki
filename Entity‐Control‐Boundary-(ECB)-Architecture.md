@@ -2,22 +2,22 @@
 
 `NUZHAT NAIRY AFRIN (NN)`
 
-####September 18, 2024*
+#### September 18, 2024
 
-## 1 Introduction
+## 1. Introduction
 
 In software development, architectural patterns play a crucial role in ensuring that a system is scalable,
 maintainable, and easy to extend. One such pattern is the Entity-Control-Boundary(ECB) architecture, which is widely used in object-oriented software design. This report will explain what ECB
 architecture is and analyze its suitability for the KI-KINBO supershop management system, an online shopping
 platform.
 
-## 2 What is Entity-Control-Boundary (ECB) Architecture?
+## 2. What is Entity-Control-Boundary (ECB) Architecture?
 
 ECB architecture is a design pattern that separates the components of a system into three distinct
 categories: Entities, Control, and Boundary. Each category has a well-defined role, which helps in
 organizing and maintaining the software more efficiently.
 
-## 2.1 Entities
+### 2.1 Entities
 
 Entities represent the core data and business logic of the system. They typically model real-world objects
 or concepts and are responsible for managing and persisting information. In a business application,
@@ -26,7 +26,7 @@ the rules and constraints of the domain, ensuring data integrity.
 For example, in the KI-KINBO supershop management system, the Product, Customer and Order would be entity
 classes, each representing a specific type of data object.
 
-## 2.2 Control
+### 2.2 Control
 
 Control classes handle the coordination of actions between entities and boundaries. They manage the
 business processes by implementing the logic that links entities together. The control layer is responsible
@@ -35,7 +35,7 @@ For instance, in the KI-KINBO application, a Cart Controller might handle the lo
 items from a shopping cart, while an Order Controller processes customer orders by interacting with the
 Customer and Order entities.
 
-## 2.3 Boundary
+### 2.3 Boundary
 
 Boundary classes represent the points of interaction between the system and external actors, such as
 users or other systems. These classes handle user input, API calls, and data output. The boundary layer
@@ -45,7 +45,7 @@ In the KI-KINBO application, boundary classes could include web or mobile interf
 customers browse products, add items to their cart, and place orders.
 
 
-## 3 Why ECB is Suitable for the KI-KINBO Supershop App?
+## 3. Why ECB is Suitable for the KI-KINBO Supershop App?
 
 The KI-KINBO supershop application is an e-commerce platform that involves complex interactions between
 customers, products, orders, and inventory. The ECB architecture is particularly well-suited for this
@@ -90,7 +90,7 @@ The entity and control classes in ECB can be reused across different features of
 the same Product entity class can be used in the product listing, search functionality, and shopping cart,
 promoting code reuse and reducing duplication.
 
-## 4 Real-World Application Example
+## 4. Real-World Application Example
 
 Consider a user browsing products in the KI-KINBO supershop management system:
 
@@ -104,7 +104,7 @@ This clear division of responsibility allows the system to be flexible and maint
 the user experience is smooth, and business rules are enforced.
 
 
-## 5 Conclusion
+## 5. Conclusion
 
 The Entity-Control-Boundary (ECB) architecture provides a solid framework for building scalable,
 maintainable, and flexible applications like the KII-KINBO supershop app. By separating data management (Entities), business logic (Control), and user interaction (Boundary), ECB makes it easier to
