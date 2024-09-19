@@ -1,10 +1,8 @@
-# Understanding Entity-Control-Boundary (ECB) Architecture
+# Understanding Entity-Control-Boundary (ECB) Architecture and Its Suitability for the KII-KINBO Supershop App
 
-# and Its Suitability for the KII-KINBO Supershop App
+*[Nuzhat Nairy Afrin]*
 
-## [Nuzhat Nairy Afrin]
-
-## September 18, 2024
+*September 18, 2024*
 
 ## 1 Introduction
 
