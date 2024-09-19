@@ -166,7 +166,7 @@ For KII-KINBO, KDoc will be invaluable in documenting classes, functions,
 and properties to ensure that the app is easy to understand and maintain. With
 Dokka, we can generate well-organized HTML documentation, useful for future
 developers and stakeholders.
-Incorporating KDoc into the development process will makeKII-KINBO
+Incorporating KDoc into the development process will make KII-KINBO
 better organized, more scalable, and easier to maintain as it evolves.
 
 
