@@ -90,7 +90,40 @@ The entity and control classes in ECB can be reused across different features of
 the same Product entity class can be used in the product listing, search functionality, and shopping cart,
 promoting code reuse and reducing duplication.
 
-## 4. Real-World Application Example
+## 4 Disadvantages of the ECB Model
+
+While ECB has many advantages, it also has its limitations:
+
+### 4.1 Increased Complexity
+
+- Multiple Classes: ECB introduces more classes, which can add complexity, especially for
+    smaller projects.
+- Overhead in Communication: Interaction between layers can introduce complexity in com-
+    munication.
+
+### 4.2 Performance Overhead
+
+
+- Extra Layers: The additional layers can lead to performance overhead.
+
+
+### 4.3 Potential for Over-engineering
+
+- Not Suitable for Simple Applications: ECB may introduce unnecessary complexity in simpler
+    projects.
+
+
+### 4.4 Learning Curve
+
+- Steep Learning Curve: The pattern can be difficult to grasp for beginners.
+
+### 4.5 Testing Complexity
+
+- More Components to Test: The distinct layers require more thorough testing.
+
+
+
+## 5. Real-World Application Example
 
 Consider a user browsing products in the KI-KINBO supershop management system:
 
@@ -104,7 +137,7 @@ This clear division of responsibility allows the system to be flexible and maint
 the user experience is smooth, and business rules are enforced.
 
 
-## 5. Conclusion
+## 6. Conclusion
 
 The Entity-Control-Boundary (ECB) architecture provides a solid framework for building scalable,
 maintainable, and flexible applications like the KII-KINBO supershop app. By separating data management (Entities), business logic (Control), and user interaction (Boundary), ECB makes it easier to
