@@ -21,7 +21,10 @@ The MVC framework consists of three main components:
 - Model
 - View
 
-![MVC Architecture]
+
+![mvc](https://github.com/user-attachments/assets/1dde9555-a3c7-4499-bb65-d71eeaf3a599)
+
+
 
 ### Controller
 
