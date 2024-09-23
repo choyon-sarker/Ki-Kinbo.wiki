@@ -11,8 +11,8 @@
 * Yumna Tasneem (YT)
 
 # Decisions
-* We have discussed about various architectural patterns like MVVM (Model-View-ViewModel),MVC (Model-View-Controller),ECB (Entity-Control-Boundary), CQRS(Command-Query-Responsibility-Segregation)
-* After discussion we decided MVVM for our project.
+* We have discussed various architectural patterns such as MVVM (Model-View-ViewModel), MVC (Model-View-Controller), ECB (Entity-Control-Boundary), and CQRS (Command-Query-Responsibility-Segregation). * After discussion, we decided on MVVM for our project. 
+* Lamia Binta Latif handed over the MVVM pattern to Choyon Sarker for further analysis. 
 # Actions
 <b id="docs-internal-guid-17271159-7fff-56c2-784e-c3f1f106518c" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
 Action | Member(s) | Deadline
