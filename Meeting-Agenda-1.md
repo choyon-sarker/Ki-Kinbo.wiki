@@ -1,5 +1,5 @@
 ## Date Time and Perform 
-`September 5 2024` `11:20 am` `discord`
+`September 5, 2024` `11:20 am` `discord`
 
 ## Meeting Chair and Note Taker
 `Lamia Binta Latif` `Raian Rashid Rimon` 
