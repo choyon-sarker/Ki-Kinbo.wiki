@@ -10,8 +10,7 @@ The MVVM pattern helps cleanly separate an application's business and presentati
 
 There are three core components in the MVVM pattern: the model, the view, and the view model. Each serves a distinct purpose. The diagram below shows the relationships between the three components.
 
-![MVVM Diagram](#) <!-- Add a diagram here -->
-
+![image](https://github.com/user-attachments/assets/7f67c732-51d3-4f2c-bad5-e74f6e9528af)
 In addition to understanding the responsibilities of each component, it's also important to understand how they interact. At a high level, the view "knows about" the view model, and the view model "knows about" the model, but the model is unaware of the view model, and the view model is unaware of the view. Therefore, the view model isolates the view from the model and allows the model to evolve independently of the view.
 
 ### The benefits of using the MVVM pattern are as follows:
@@ -76,7 +75,7 @@ While it is not necessary to use these frameworks, they can speed up and standar
 The MVVM (Model-View-ViewModel) pattern is the best architectural option for the **"Ki Kinbo!" supershop project** due to the following reasons:
 
 ### 1. Separation of Concerns
-** Project Needs:** Your supershop project requires managing functionalities like user registration, product browsing, personalized recommendations, order management, payment handling, and stock tracking.
+- **Project Needs:** Your supershop project requires managing functionalities like user registration, product browsing, personalized recommendations, order management, payment handling, and stock tracking.
 - **MVVM Advantage:** MVVM effectively separates the UI (View), business logic (Model), and interaction logic (ViewModel), making the system easier to maintain and update. Developers can work on different parts of the app without interference.
 
 ### 2. Modularity
