@@ -3,7 +3,7 @@
 ## dependencies
 `implementation(libs.dokka.gradle.plugin)`
 ## Custom output directory
-` tasks.dokkaHtml.configure {`
+* ` tasks.dokkaHtml.configure {`
     `outputDirectory.set(file("../documentation/html"))`
  `}`
 ## Running Dokka
