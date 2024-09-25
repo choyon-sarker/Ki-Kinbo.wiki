@@ -8,4 +8,6 @@
  `}`
 ## Running Dokka
 * For Windows: use `gradlew.bat`
+* Run: `gradlew.bat dokkaHtml` to generate HTML Docs
 * For Linux or Mac: use` ./gradlew`
+* un: `./gradlew dokkaHtml` to generate HTML Docs
