@@ -1,4 +1,6 @@
-[![Watch the video](https://youtu.be/lcpnnJtDdAU?si=Zzrk5WZtCTo8pbpB)
+## Watch on Our Youtube Channel
+[Documentation tool integration tutorial on Youtube](https://youtu.be/lcpnnJtDdAU?si=Zzrk5WZtCTo8pbpB)
+## Watch on Our Google Drive Link
 [Documentation tool integration tool tutorial here](https://drive.google.com/file/d/15T3oQ9LTJNigVFTcd7SepFdtzkQJrjvR/view?usp=sharing)
 
 
