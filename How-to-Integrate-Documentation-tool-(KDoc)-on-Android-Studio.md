@@ -1,5 +1,5 @@
 
-[![Documentation tool integration tool tutorial here](https://drive.google.com/file/d/15T3oQ9LTJNigVFTcd7SepFdtzkQJrjvR/view?usp=drive_link)]
+[![Documentation tool integration tool tutorial here](https://drive.google.com/file/d/15T3oQ9LTJNigVFTcd7SepFdtzkQJrjvR/view?usp=sharing)]
 
 ## plugins
 * `id("org.jetbrains.dokka") version "1.9.20"`
