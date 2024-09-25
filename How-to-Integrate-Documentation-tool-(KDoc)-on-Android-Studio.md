@@ -3,9 +3,9 @@
 ## dependencies
 `implementation(libs.dokka.gradle.plugin)`
 ## Custom output directory
-* ` tasks.dokkaHtml.configure {`
-*     `outputDirectory.set(file("../documentation/html"))`
-* `}`
+` tasks.dokkaHtml.configure {`
+    `outputDirectory.set(file("../documentation/html"))`
+ `}`
 ## Running Dokka
 * For Windows: use `gradlew.bat`
 * For Linux or Mac: use` ./gradlew`
