@@ -1,5 +1,5 @@
 ## Date, Time and Location
-`September 22, 2024`
+`September 23, 2024`
 `12:10 pm`
 `CSE-JU`
 
@@ -13,9 +13,8 @@
 
 ## Decision Needed
 * We discussed and assigned software architecture models among all members, On tomorrow’s discussion we’ll finalize which model we will choose for our project.
-* Discussion about DFD concept
-* We will draw DFD Level-0 and Level-1 diagram for our project.
-* We will design our Database Schema.
+* Decision on who will be assigned which part of the DFD design
+* Decision on the finalization of our Database Schema.
 
 ## General Items
 * Post every update on discord.
