@@ -112,40 +112,45 @@ with T.
 <img src='https://github.com/user-attachments/assets/b02a1021-f9ea-49df-a511-df36262c7f45'>
 
 
-**10. Coroutines (Suspending Functions)**
-
+## 10. Coroutines (Suspending Functions)
 
 - Suspending functions in Kotlin typically include the suspend keyword.
     The name can reflect an asynchronous action but follows the same
     naming conventions as functions.
 
-**11. White Spaces**
+<img src='https://github.com/user-attachments/assets/b2835d92-8f5f-4d85-bc7d-727450d10db7'>
 
-**11.1 indentation** :
+## 11. White Spaces
+
+### 11.1 indentation
 
 - Use **4 spaces** for indentation, and do not use tabs. This makes the code
     and comments uniform across different text editors.
+<img src='https://github.com/user-attachments/assets/e76283a3-93f1-48c4-b7f1-1ca019137a05'>
 
-**11.2 Spaces After KDoc Tags** :
+### 11.2 Spaces After KDoc Tags
 
 - After the @param, @return, and other KDoc tags, there should
     be **exactly one space** before the description starts.
+<img src='https://github.com/user-attachments/assets/cf7a4d86-c8c6-40bc-9ab1-b8d9a3fc8940'>
 
-11.3 **Blank Lines Between Sections** :
+### 11.3 Blank Lines Between Sections
 
 - Use **one blank line** to separate different sections of the KDoc, like the
     description and tag sections (@param, @return, etc.), for clarity.
+<img src='https://github.com/user-attachments/assets/237baf29-55f7-4cf3-9156-aea56c4d18c2'>
 
-11.4 **Spaces Around Operators and Keywords** :
-
+### 11.4 Spaces Around Operators and Keywords
 - Always use spaces around operators like =, +, - , *, and between control
     keywords and their parentheses, such as if (condition) and for (item in
     list).
+<img src='https://github.com/user-attachments/assets/942a4bc2-bdbd-41b0-9153-be8d18a5add4'>
 
-11.5 **No Trailing White Spaces** :
-
+### 11.5 No Trailing White Spaces
 - Avoid trailing white spaces at the end of lines. Many editors can
     highlight or automatically remove them.
+
+
 
 **11.6 Spaces Before and After Curly Braces** :
 
