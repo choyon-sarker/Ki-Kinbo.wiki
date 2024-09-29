@@ -152,53 +152,56 @@ with T.
 
 
 
-**11.6 Spaces Before and After Curly Braces** :
-
+### 11.6 Spaces Before and After Curly Braces
 
 - Ensure **one space** before { in control structures and after } in the closing
     block.
+<img src='https://github.com/user-attachments/assets/fbcd5e72-54bd-4507-aa67-32419c2c85d2'>
 
-11.7 **Blank Lines Between Methods** :
+### 11.7 Blank Lines Between Methods
 
 - Place a **blank line** between methods and class members to increase
     readability.
+<img src='https://github.com/user-attachments/assets/979ec705-6c28-4f9e-9e78-d95abbeb32ca'>
 
-**11.8 Alignment of Parameters in Method Signatures** :
-
+### 11.8 Alignment of Parameters in Method Signatures
 - When method signatures are long and span multiple lines, align
     subsequent lines properly by starting them with **four spaces** after the
     opening parenthesis.
+<img src='https://github.com/user-attachments/assets/f7def9ca-481f-41b6-85d9-c4e61f3db781'>
 
-**12.** Curly Braces
+## 12. Curly Braces
 
 - Open curly braces { should not be followed by a new line. They should be
     at the end of the line.
 - Closing curly braces } should be on a new line aligned with the beginning
     of the corresponding block.
+<img src='https://github.com/user-attachments/assets/e118a35a-725d-4b61-9f46-dd2af2981a7e'>
 
-**13 .Commenting
-13 .1.** KDoc Commenting
+## 13. Commenting
+### 13.1 KDoc Commenting
 
 - Use KDoc (/** */) for documenting functions, classes, and parameters.
 - Always document public APIs and provide a description of parameters
     and return types.
+<img src='https://github.com/user-attachments/assets/c9777c48-4388-4b26-8f9f-77cad1ce5d3c'>
 
-**13. 2** Single line and Multi line comments
+### 13.2 Single line and Multi line comments
 
 - Comment every **3 - 7 lines of code**.
-
-
 - Use single-line comments (//) for short explanations.
 - Use multi-line comments (/* */) for detailed documentation or block
     comments.
+<img src='https://github.com/user-attachments/assets/50dbfb6e-0f2f-427b-b929-adbc675c5d87'>
 
-**14.** Exception Handling
-
+## 14. Exception Handling
 - Always handle exceptions using **try-catch** blocks.
 - Provide meaningful messages for exceptions.
 
-**15.** Import Formatting
+<img src='https://github.com/user-attachments/assets/e3176493-c80a-4874-ab49-8629fe11a27e'>
 
+
+## 15. Import Formatting
 - **Group imports logically** by keeping similar types of imports together
     (standard library imports, third-party imports, project-specific imports).
 - **Avoid wildcard imports** (e.g., import kotlin.*). Instead, import only what
@@ -206,26 +209,45 @@ with T.
 - **Static imports** should follow regular imports, ensuring that they are
     placed after the non-static imports.
 
-**16.** File and Folder Structure
+<img src='https://github.com/user-attachments/assets/b3868f9b-ac29-432f-bd4c-ffe4a98aaf66'>
+
+
+## 16. File and Folder Structure
 
 - Organize files logically by **feature or module** , grouping related
     components (e.g., models, services, views) in the same folder.
 - Use consistent folder naming and structure to make the project easy to
     navigate. Folder names should follow **lowercase naming**
     **conventions** with no underscores.
+<img src='https://github.com/user-attachments/assets/b7a6907b-d7dd-43a8-9415-c64dd3ba6bdb'>
 
-**17.** Code Reusability
+## 17. Code Reusability
 
 - Break down large tasks into **smaller, reusable functions**. This increases
     readability, maintainability, and testability of the code.
 - Avoid code duplication by creating methods that handle repetitive logic
     and can be reused in multiple parts of the application
-
-
 **Example** : Instead of repeating the same logic in multiple places, extract it into
 a reusable function:
+<img src='https://github.com/user-attachments/assets/cdb465d9-0ab8-4082-b8e6-7b600c211b91'>
 
-**Summery Table**
+## Summery Table
+
+<b id="docs-internal-guid-17271159-7fff-56c2-784e-c3f1f106518c" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
+Component | Naming Convention | Example
+-- | -- | --
+Class/Interface | PascalCase | `Person`, `Drivable`
+Function | camelCase | `calculateTotal()`, `printReport`()`
+Variable/Property | camelCase | `firstName`, `totalAmount`
+Boolean Property | isX/hasX/canX | `isActive`, `hasPermission`
+Constant | UPPER_SNAKE_CASE | `MAX_RETRIES`, `API_ENDPOINT`
+Package | lowercase | `com.example.myapp`
+Enum | PascalCase, UPPER_SNAKE_CASE | `Color`, `RED, GREEN, BLUE`
+Type Parameter (Generic) | Single Letter (T, E, K) | `Box<T>`,`Mapper<InputType, OutputType>`
+Test Methods | camelCase | `shouldReturnCorrectTotalWhenItemsAdded()`
+Extension Functions | camelCase | `String.isValidEmail()`
+Companion Object | PascalCase | `companion object Factory`
+
 
 **References:**
 
