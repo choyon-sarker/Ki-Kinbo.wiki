@@ -237,7 +237,7 @@ a reusable function:
 Component | Naming Convention | Example
 -- | -- | --
 Class/Interface | PascalCase | `Person`, `Drivable`
-Function | camelCase | `calculateTotal()`, `printReport`()`
+Function | camelCase | `calculateTotal()`, `printReport()`
 Variable/Property | camelCase | `firstName`, `totalAmount`
 Boolean Property | isX/hasX/canX | `isActive`, `hasPermission`
 Constant | UPPER_SNAKE_CASE | `MAX_RETRIES`, `API_ENDPOINT`
@@ -249,14 +249,8 @@ Extension Functions | camelCase | `String.isValidEmail()`
 Companion Object | PascalCase | `companion object Factory`
 
 
-**References:**
-
-1. Official Kotlin Documentation (KDoc):
-https://kotlinlang.org/docs/kotlin-doc.html
-2. Documentation with KDoc for Kotlin/Android
-https://medium.com/@drflakelorenzgerman/documentation-with-kdoc-for-kotlin-android-
-a93c99dfe
-3. Kotlin Style Guide by Android Developers:
-https://developer.android.com/kotlin/style-guide
-4. Kotlin Style Guide on github
-https://github.com/ditn/KotlinStyleGuide
+## References
+1. [Official Kotlin Documentation (KDoc):](https://kotlinlang.org/docs/kotlin-doc.html)
+2. [Documentation with KDoc for Kotlin/Android](https://medium.com/@drflakelorenzgerman/documentation-with-kdoc-for-kotlin-android-a93c99dfe74)
+3. [Kotlin Style Guide by Android Developers:](https://developer.android.com/kotlin/style-guide)
+4. [Kotlin Style Guide on github](https://github.com/ditn/KotlinStyleGuide)
