@@ -90,7 +90,8 @@ with T.
 - Kotlin allows more descriptive function names, and when writing test
     methods, use **camelCase** with descriptive names.
 - It's common to prefix test functions with should or test.
-<img src='https://github.com/user-attachments/assets/a33908d1-2d99-49ec-812d-8d7df15e0f51'>
+<img src='https://github.com/user-attachments/assets/b907312d-723b-40ea-a349-f7753f3de323'>
+
 
 ## 7. Companion Object and Factory Names
 
