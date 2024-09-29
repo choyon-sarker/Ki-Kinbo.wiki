@@ -70,6 +70,7 @@ Boolean properties should follow naming conventions such as:
 ### 3.2. Constants (Immutable Variables)
 
 Use **UPPER_SNAKE_CASE** for constants, declared with **const val**
+
 <img src='https://github.com/user-attachments/assets/dafd4de4-3924-4cf1-bcd7-1f6e000f8d01'>
 
 ## 4. Enums
