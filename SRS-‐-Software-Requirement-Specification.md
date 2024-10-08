@@ -780,6 +780,9 @@ Success:
 - The system prompts the user to provide the delivery address or select the Google Maps option.
 - If the entered location is valid, the system proceeds to the order summary and payment screen.
 - After completing the payment, the user receives a confirmation and estimated delivery details.
+
+Failure:
+
 - If the cart is empty, an alert is displayed: "No products selected!"
 - If the entered location is invalid, an alert is displayed: "Please provide a valid location."
 - If there is a poor network connection, the Google Maps option may be unavailable or slow to load.
