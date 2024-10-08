@@ -634,8 +634,13 @@ they can easily find and make informed decisions about their purchases
 Success:
 
 - Customers can browse different categories and see all items listed under each category.
-- Customers can click on any item to view its detailed information, such as description, price, and avail-
-    ability.
+- When customers are taken to the product detail page, they can view,
+     - High-quality images of the product from multiple angles.
+     - Product descriptions, including size, color, materials etc.
+     - Price and availability information.
+     - Customer reviews and ratings.
+- Customer can zoom in on product images for better clarity.
+- Customers can add any product the cart, directly from the product page.
 
 Failure:
 
