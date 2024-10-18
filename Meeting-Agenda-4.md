@@ -1,5 +1,5 @@
 ## Date Time and Platform
-`18 October 2024` `10:00 PM` `Discord`
+`18 October 2024` `8:00 PM` `Discord`
 ## Meeting Chair and Note Taker
 `CHOYON SARKER` `LAMIA BINTA LATIF`
 ## Information Updates/Reminders
