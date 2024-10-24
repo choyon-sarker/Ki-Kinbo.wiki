@@ -3,4 +3,4 @@
 ## [Kotlin Coding Standard](https://github.com/choyon-sarker/Ki-Kinbo/blob/c0e3e2ab012fadf0f6b170daa1a9944865046842/Resources/Kotlin%20Coding%20Standard%20.pdf)
 ## [MVVM Architectural Pattern](https://github.com/choyon-sarker/Ki-Kinbo/blob/14d6f23f88059b69dd2adc8cc7974177fc7cb778/Resources/MVVM%20.pdf)
 ## [Junit5 for unit testing](https://github.com/choyon-sarker/Ki-Kinbo/blob/fb887df95d3df505b3e8a5851814ea8439d425d8/Resources/JUnit5_Unit_Testing_Report_by(Choyon).pdf)
-## [Github action for CI](https://github.com/choyon-sarker/Ki-Kinbo/blob/cf16fecf7954daaf8f39e6fa4ed00703077aa208/Resources/CITT__GitHub_Actions_draft_.pdf)
+## [Github Action for CI](https://github.com/choyon-sarker/Ki-Kinbo/blob/cf16fecf7954daaf8f39e6fa4ed00703077aa208/Resources/CITT__GitHub_Actions_draft_.pdf)
