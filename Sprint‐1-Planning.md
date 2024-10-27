@@ -13,8 +13,8 @@
 * Ten (10) use cases among the eighteen (18) from the SRS for product backlog
 * Five (5) use cases from the ten (10) for sprint-1 backlog
 * Daily Scrum meeting every two days at 10.30 pm
-* Scrum Master RR
-* Scrum team members NN, CS, LB, RR, YT
+* Scrum Master `RR`
+* Scrum team members `NN`, `CS`, `LB`, `RR`, `YT`
 
 ## Actions:
 * Created Product Backlog
