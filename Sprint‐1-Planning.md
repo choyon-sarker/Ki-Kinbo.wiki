@@ -25,9 +25,9 @@
 <b id="docs-internal-guid-17271159-7fff-56c2-784e-c3f1f106518c" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
 Action (Use Case) | Member(s) |Estimated Time for Completion (In Hours)| Deadline 
 -- | -- | -- | -- 
-View Product | LB | 01/11/2024
-Search Product | CS | 01/11/2024
-Add Items to Cart | NN | 01/11/2024
-Review & Rate Items | YT | 01/11/2024
-See Feedback of Products | RR | 01/11/2024
+View Product | LB | 16 | 01/11/2024 
+Search Product | CS | 18 | 01/11/2024
+Add Items to Cart | NN | 15 | 01/11/2024 
+Review & Rate Items | YT | 15 | 01/11/2024
+See Feedback of Products | RR | 13 | 01/11/2024
 </div></b>
