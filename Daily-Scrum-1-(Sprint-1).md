@@ -13,7 +13,7 @@
 ## Scrum Master
 `Raian Rashid (RR)`
 
-## Team Updates On Tasks
+## Team Task Updates
 
 ### `Choyon Sarker`
 - **Completed Yesterday:** Implement the homepage layout and search option button with search option layout
