@@ -38,7 +38,7 @@
 ### `Raian Rashid`
 - **Completed Yesterday:** Function created.
 - **Planned for Today:** Apply coding standards, document the code, create a Git branch, and push the function.
-- **Challenges:** Apply coding standards, document the code, create a Git branch, and push the function.
+- **Challenges:** No issues reported.
 
 ---
 
