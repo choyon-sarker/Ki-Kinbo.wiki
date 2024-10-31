@@ -1,4 +1,4 @@
-# Daily Scrum 1 for Sprint 1 Report
+# Daily Scrum 4 for Sprint 1 Report
 
 ## Date, Time and Platform
 `October 31, 2024` `10.30 PM` `Google Meet`
