@@ -47,5 +47,5 @@
 ---
 
 ## Next Steps
-- Resolve Data Fetching Logic: Review `NN`'s code logic for fetching data to identify and resolve errors.
+- **Resolve Data Fetching Logic:** Review `NN`'s code logic for fetching data to identify and resolve errors.
 - **Create Data Class:** Assist `YT` in creating the new data class.
