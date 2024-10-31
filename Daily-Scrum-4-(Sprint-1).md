@@ -32,7 +32,7 @@
 
 ### `Yumna Tasneem`
 - **Completed Yesterday:** Added coding standards, documentation, and applied MVVM architecture; pushed changes to the Git branch.
-- **Planned for Today:** Generate test cases and start unit testing.
+- **Planned for Today:** Create testing environment, generate test cases and start unit testing.
 - **Challenges:** No problems encountered.
 ### `Raian Rashid`
 - **Completed Yesterday:** Added documentation and applied MVVM architecture; pushed changes to the Git branch.
