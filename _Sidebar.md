@@ -6,3 +6,4 @@
 ## [Github Action for CI](https://github.com/choyon-sarker/Ki-Kinbo/blob/cf16fecf7954daaf8f39e6fa4ed00703077aa208/Resources/CITT__GitHub_Actions_draft_.pdf)
 ## [Sprint 1 Planning](https://github.com/choyon-sarker/Ki-Kinbo/blob/main/Resources/Sprint%201%20Planning.pdf)
 ## [Sprint 2 Planning](https://github.com/choyon-sarker/Ki-Kinbo/blob/b0578c3b1044eaefa1a2a83593a0a41321daae35/Resources/sprint%202%20planning.pdf)
+## [Sprint 1 Retrospective Meeting Minutes](https://github.com/choyon-sarker/KiKinbo/blob/main/Resources/Sprint%201%20Retrospective%20Meeting%20Minutes.pdf)
