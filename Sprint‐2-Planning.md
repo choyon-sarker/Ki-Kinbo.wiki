@@ -26,9 +26,9 @@
 <b id="docs-internal-guid-17271159-7fff-56c2-784e-c3f1f106518c" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
 Action (Use Case) | Member(s) |Estimated Time for Completion (In Hours)| Deadline 
 -- | -- | -- | -- 
-Track Order(customer)| YT | 15 | 09/11/2024
-Order Placement | CS | 17 | 09/11/2024
-Pay Bill (customer) | RR | 16 | 09/11/2024 
-Cancel Order (customer) | LB | 14 | 09/11/2024
-Track Stock Level (Admin) | NN| 16 | 09/11/2024
+Track Order(customer)| YT | 15 | 11/11/2024
+Order Placement | CS | 17 | 11/11/2024
+Pay Bill (customer) | RR | 16 | 11/11/2024 
+Cancel Order (customer) | LB | 14 | 11/11/2024
+Track Stock Level (Admin) | NN| 16 | 11/11/2024
 </div></b>
