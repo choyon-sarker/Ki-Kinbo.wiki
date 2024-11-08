@@ -18,17 +18,17 @@
 ## Team Task Updates
 
 ### `Choyon Sarker`
-- **Completed Yesterday:** Wrote two test case function according to my test cases . two test function work nicely without any issue.
+- **Completed Yesterday:** Wrote two test case function according to my test cases. Two test functions work nicely without any issue.
 
-- **Planned for Today:** Will complete max of my critical function according to my test cases and try to learn continuous integration.
+- **Planned for Today:** Will complete most of my critical function according to my test cases and try to learn continuous integration.
 
-- **Challenges:** no issue faced.
+- **Challenges:** No issue faced.
 
 ### `Lamia Binta Latif`
-- **Completed Yesterday:** Generated test cases and upload the file on discord, and try to implement function according to one of the test cases
+- **Completed Yesterday:** Generated test cases and upload the file on discord, and tried to implement function according to one of the test cases
 - **Planned for Today:** Will complete the rest of the function according to the test case.
 
-- **Challenges:** Isseus arised when I tried to connect the database, I couldn’t retrieve data from database for test case execution
+- **Challenges:** Issues arose when I tried to connect the database, I couldn’t retrieve data from database for test case execution
 
 ### `Nuzhat Nairy Afrin`
 - **Completed Yesterday:** Tried to build test case environment.
