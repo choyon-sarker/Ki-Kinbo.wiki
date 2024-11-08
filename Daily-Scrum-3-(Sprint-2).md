@@ -33,7 +33,7 @@
 ### `Nuzhat Nairy Afrin`
 - **Completed Yesterday:** Tried to build test case environment.
 
-- **Planned for Today:**Did not succeed so I Will try Again.
+- **Planned for Today:** Did not succeed so I Will try Again.
 
 - **Challenges:** Environment is requiring a lower gradle version but the plugins require a higher gradle version
 
