@@ -12,8 +12,8 @@
 
 ## Scrum Master
 `Choyon Sarker (CS)`
-## Meeting Minute
-`Lamia Binta Latif`
+## Minute Note-taker
+`Lamia Binta Latif (LB)`
 
 ## Team Task Updates
 
