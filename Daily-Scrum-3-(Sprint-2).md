@@ -18,7 +18,7 @@
 ## Team Task Updates
 
 ### `Choyon Sarker`
-- **Completed Yesterday:**Wrote two test case function according to my test cases . two test function work nicely without any issue.
+- **Completed Yesterday:** Wrote two test case function according to my test cases . two test function work nicely without any issue.
 
 - **Planned for Today:** Will complete max of my critical function according to my test cases and try to learn continuous integration.
 
