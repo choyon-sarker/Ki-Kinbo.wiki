@@ -1,5 +1,5 @@
 # Team Name : LessThanSix
-49 Batch, Department of Computer Science & Engineering, Jahangirnagar University, Bangladesh
+49th Batch, Department of Computer Science & Engineering, Jahangirnagar University, Bangladesh
 # Team Members : 
 - NUZHAT NAIRY AFRIN (NN)- 355
 - LAMIA BINTA LATIF (LB)- 366
