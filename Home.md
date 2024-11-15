@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="https://github.com/choyon-sarker/Ki-Kinbo/blob/main/Resources/Ki-Kinbo!.png" alt="App PNG" />
+</div>
+
+
 # Team Name : LessThanSix
 49th Batch, Department of Computer Science & Engineering, Jahangirnagar University, Bangladesh
 # Team Members : 
