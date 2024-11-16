@@ -43,17 +43,17 @@ During the middle of the sprint work in Android Studio, my test environment cras
 
 ### Raian Rashid (RR)
 1. **What Went Well**   
-Successfully created Pay Bill functionality and generated several test cases for the TDD approach. Layout created, and everything was pushed to the git branch.                                                                                                                                                                               1. **What Went Wrong**   
+Successfully created Pay Bill functionality and generated several test cases for the TDD approach. Layout created, and everything was pushed to the git branch.
+1. **What Went Wrong**   
 Several merge conflicts faced during the CI process. More options of payment methods were missing. 
 1. **Opportunities for Improvement**  
 Different payment options can be implemented. For a better CI approach, new code updates should be pushed to the main branch as well to reduce and fix merge conflicts.
 
 ### Yumna Tasneem (YT)
 1. **What Went Well**   
-Designed UI for track order functionality and generated possible test cases for every feature.   Everything related to this functionality was pushed in the respective github branch. 
-                                                                                                                                                                                   1. **What Went Wrong**   
+Designed UI for track order functionality and generated possible test cases for every feature.   Everything related to this functionality was pushed in the respective github branch.
+1. **What Went Wrong**   
 Test case failures were faced in the process. Merge conflicts faced in the CI process. 
-
 1. **Opportunities for Improvement**  
 More features can be added in the testing and for CI implementation, new code updates  to be pushed in the main branch to reduce merge conflicts.
 
