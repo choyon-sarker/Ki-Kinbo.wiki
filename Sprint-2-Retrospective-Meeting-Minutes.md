@@ -62,8 +62,8 @@ More features can be added in the testing and for CI implementation, new code up
 I successfully implemented the 'Track Stock Levels' module.
 I followed coding standards consistently and utilized KDoc to generate detailed documentation, improving the maintainability and clarity of the codebase.
 I created and executed multiple test cases using hardcoded and dummy data, ensuring robust functionality, adhering to TDD (Test-Driven Development) principles. This approach helped identify potential issues early in the development cycle.
-In Sprint 2, I applied the MVVM architecture more effectively, I had made a mistake on Sprint 1, which I resolved with the help of my teammates, achieving a better separation of concerns between the model, view, and viewmodel components. 
-                                                                                                                                                                                   1. **What Went Wrong**   
+In Sprint 2, I applied the MVVM architecture more effectively, I had made a mistake on Sprint 1, which I resolved with the help of my teammates, achieving a better separation of concerns between the model, view, and viewmodel components.
+1. **What Went Wrong**   
 While attempting to set up the testing environment, I faced multiple issues, which occurred due to my limitation of knowledge, It resulted in a significant delay.
 I used dummy datas which were hardcoded for test cases, but this limited real-world accuracy.
 Additionally, the test environment was unstable. The Android Studio Gradle had some bugs which they said would fix on their upgraded version. As a result, frequent crashes slowed progress and made testing more challenging.
