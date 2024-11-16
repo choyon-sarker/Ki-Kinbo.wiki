@@ -86,6 +86,18 @@ Furthermore, our team struggled to implement Continuous Integration (CI), leavin
 
 
 ## Takeaways from this Sprint
+* Improve database access methods for real-world testing, reducing reliance on mock data. Enhance database connectivity and resolve Android Studio test environment issues, particularly Gradle compatibility, to prevent crashes and ensure stability.
 
+* Complete the CI pipeline using GitHub Actions for automated testing, builds, and deployments. Finalize CI setup to ensure consistent, automated testing and deployment, reducing manual errors.
+
+* Expand test coverage with real data to improve testing accuracy beyond mock data limitations. Integrate real-world data into tests to enhance accuracy, coverage, and reliability.
+
+* Strengthen version control by managing backup branches and regular merging to minimize conflicts. Improve GitHub workflow by addressing push/pull errors, setting up backup branches, and establishing routine merging to avoid conflicts and ensure synchronization.
+
+* Apply MVVM with a clear separation of concerns and continue using KDoc for clean, maintainable documentation. Maintain the MVVM structure and enhance documentation practices to ensure clarity and long-term code maintainability.
+
+* Improve team familiarity with CI setup and test environment management. Foster knowledge sharing and upskilling to ensure the team manages CI and test environments effectively.
+
+* Automate testing, builds, and deployments through CI to increase efficiency and reduce manual errors. Prioritize automation in testing, builds, and deployments to streamline processes and improve overall project efficiency.
 
 
