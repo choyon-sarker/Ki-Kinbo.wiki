@@ -27,10 +27,10 @@ In sprint 2, I applied the MVVM architecture with a deeper understanding than in
 1. **What Went Wrong**   
 I attempted to connect to the database and retrieve data but was unsuccessful. To work around this, I created a mock database and used it for my test cases. However, I encountered issues with the test environment—it crashed, and I was unable to re-establish it for testing my functions. Additionally, I faced a GitHub error when trying to push my changes to the 'CancelOrder_LB' branch, which prevented me from updating the branch with my latest code so I Have to create a new branch ‘cancelOrderFinal_LB’. As a team, we also struggled with implementing continuous integration, which remains incomplete.
 1. **Opportunities for Improvement** 
-* Database Connectivity: Improve methods for reliable database access to enable real-world testing without relying on mock data.
-* Test Environment Stability: Enhance the resilience of the test environment, and update the gradle version.
-* GitHub Issue Resolution: Strengthen version control practices by troubleshooting GitHub errors and setting up backup branches to avoid delays.
-* Continuous Integration (CI): Focus on completing CI to streamline testing and deployment, improving team workflow and integration consistency.
+* **Database Connectivity:** Improve methods for reliable database access to enable real-world testing without relying on mock data.
+* **Test Environment Stability:** Enhance the resilience of the test environment, and update the gradle version.
+* **GitHub Issue Resolution:** Strengthen version control practices by troubleshooting GitHub errors and setting up backup branches to avoid delays.
+* **Continuous Integration (CI):** Focus on completing CI to streamline testing and deployment, improving team workflow and integration consistency.
               
 ### Choyon Sarker (CS)
 1. **What Went Well**   
@@ -38,8 +38,8 @@ I successfully specified and created test cases for the 'Place Order' feature ac
 1. **What Went Wrong**   
 During the middle of the sprint work in Android Studio, my test environment crashed due to incompatible Gradle builds. I identified the problem when I tried to apply CI in our project. As a result, merge conflicts occurred for all branches whenever I pulled and pushed through the CI pipeline.
 1. **Opportunities for Improvement**   
-* Android Studio Test Environment : I need to gain a clearer understanding of using the Android Studio test environment and Gradle builds. Unnecessary Gradle build issues can crash the entire environment.
-* Continuous Integration (CI) and  GitHub Actions : I also need a deeper understanding of Continuous Integration (CI), specifically how to apply CI through GitHub Actions, as well as how to handle pull and push requests and merge branches using CI.
+* **Android Studio Test Environment :** I need to gain a clearer understanding of using the Android Studio test environment and Gradle builds. Unnecessary Gradle build issues can crash the entire environment.
+* **Continuous Integration (CI) and  GitHub Actions :** I also need a deeper understanding of Continuous Integration (CI), specifically how to apply CI through GitHub Actions, as well as how to handle pull and push requests and merge branches using CI.
 
 ### Raian Rashid (RR)
 1. **What Went Well**   
@@ -71,10 +71,10 @@ On GitHub, I faced problems pushing my changes to the 'TrackStockLevels_NN' bran
 Furthermore, our team struggled to implement Continuous Integration (CI), leaving automated testing and deployment incomplete.
 
 1. **Opportunities for Improvement**  
-* Database Connectivity: Prioritize resolving database issues by experimenting with alternative connectivity methods or using a more stable database solution for smoother integration and testing.
-* Test Environment Resilience: Focus on making the test environment more robust, including reviewing dependencies, upgrading the Gradle version, and allocating time for infrastructure stability.
-* GitHub Workflow Efficiency: Improve version control practices by regularly synchronizing local and remote branches, and establish guidelines for managing merges and conflicts.
-* Continuous Integration (CI): Allocate team resources to complete the CI pipeline, automating testing and deployment to save time and enhance collaboration.
+* **Database Connectivity:** Prioritize resolving database issues by experimenting with alternative connectivity methods or using a more stable database solution for smoother integration and testing.
+* **Test Environment Resilience:** Focus on making the test environment more robust, including reviewing dependencies, upgrading the Gradle version, and allocating time for infrastructure stability.
+* **GitHub Workflow Efficiency:** Improve version control practices by regularly synchronizing local and remote branches, and establish guidelines for managing merges and conflicts.
+* **Continuous Integration (CI):** Allocate team resources to complete the CI pipeline, automating testing and deployment to save time and enhance collaboration.
 
 
 ## Takeaways from this Sprint
