@@ -7,3 +7,4 @@
 ## [Sprint 1 Planning](https://github.com/choyon-sarker/Ki-Kinbo/blob/main/Resources/Sprint%201%20Planning.pdf)
 ## [Sprint 2 Planning](https://github.com/choyon-sarker/Ki-Kinbo/blob/aa3219a04b1ae41e519869225ad39adf895796ba/Resources/sprint%202%20planning.pdf)
 ## [Sprint 1 Retrospective Meeting Minutes](https://github.com/choyon-sarker/Ki-Kinbo/blob/main/Resources/Sprint%201%20Retrospective%20Meeting%20Minutes.pdf)
+## [Sprint 2 Retrospective Meeting Minutes](https://github.com/choyon-sarker/Ki-Kinbo/blob/2a763b7c97d81d9ee00c691ca08dbf4f99577354/Resources/Sprint_2_Reteospective_meeting_minutes.pdf)
